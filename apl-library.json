@@ -1,0 +1,20 @@
+{
+  "name": "rdkit",
+  "package": "rdkit",
+  "version": "1.0.0",
+  "title": "مكتبة rdkit — المعلوماتية الكيميائية للغة APL",
+  "description": "المعلوماتية الكيميائية. كلمات عربية للغة APL تلف حزمة rdkit.",
+  "entry": "rdkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rdkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rdkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rdkit"
+}
