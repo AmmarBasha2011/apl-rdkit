@@ -24,7 +24,7 @@ pip install rdkit
 
 ## الكلمات اللي بتضيفها
 
-**4061 عنصراً عربياً** (الدوال: 3516، الثوابت: 545).
+**4059 عنصراً عربياً** (الدوال: 3514، الثوابت: 545).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -280,11 +280,9 @@ pip install rdkit
 | `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_أضف_بيت` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.AddBit` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_جلب_بيتس` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.GetBits` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_جلب_نوم_بيتس` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.GetNumBits` | دالة |
-| `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_سكور_إلى_دب` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.ScoreToDb` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_سكور_ويث_عند_بيتس` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.ScoreWithOnBits` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_سكور_ويث_فهرس` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.ScoreWithIndex` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_ضبط_بيتس` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.SetBits` | دالة |
-| `آردي_كيت_بيانات_ستروكتس_بيت_ينسيمبل_بيت_ينسيمبل_ينيت_سكور_تابل` | `rdkit.DataStructs.BitEnsemble.BitEnsemble.InitScoreTable` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_توب_N_كونتينير_توب_N_كونتينير` | `rdkit.DataStructs.TopNContainer.TopNContainer` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_توب_N_كونتينير_توب_N_كونتينير_أدرج` | `rdkit.DataStructs.TopNContainer.TopNContainer.Insert` | دالة |
 | `آردي_كيت_بيانات_ستروكتس_توب_N_كونتينير_توب_N_كونتينير_اعكس` | `rdkit.DataStructs.TopNContainer.TopNContainer.reverse` | دالة |
